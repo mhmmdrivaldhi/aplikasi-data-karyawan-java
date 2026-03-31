@@ -1,0 +1,68 @@
+/* ── General ──────────────────────────────────────────────────────── */
+body {
+    background-color: #f0f4f8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ── Navbar ───────────────────────────────────────────────────────── */
+.navbar-brand {
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+}
+
+/* ── Card ─────────────────────────────────────────────────────────── */
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.card-header {
+    border-radius: 12px 12px 0 0 !important;
+}
+
+/* ── Table ────────────────────────────────────────────────────────── */
+#tabelData thead th {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+}
+
+#tabelData tbody tr:hover {
+    background-color: #eef3fb;
+    transition: background-color 0.2s ease;
+}
+
+/* ── Badge Perempuan (pink) ───────────────────────────────────────── */
+.bg-pink {
+    background-color: #e91e8c;
+    color: #fff;
+}
+
+/* ── Modal ────────────────────────────────────────────────────────── */
+.modal-content {
+    border: none;
+    border-radius: 12px;
+}
+
+.modal-header {
+    border-radius: 12px 12px 0 0;
+}
+
+/* ── Form ─────────────────────────────────────────────────────────── */
+.form-control:focus,
+.form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.2);
+}
+
+/* ── Button Aksi ──────────────────────────────────────────────────── */
+.btn-sm {
+    min-width: 32px;
+}
+
+/* ── Toast ────────────────────────────────────────────────────────── */
+.toast {
+    min-width: 280px;
+    font-size: 0.9rem;
+}
