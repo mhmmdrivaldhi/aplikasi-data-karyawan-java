@@ -1,4 +1,4 @@
-# 📋 Aplikasi Data Pribadi
+# 📋 Aplikasi Data Karyawan
 
 Aplikasi CRUD Full Stack untuk manajemen Data Karyawan, dibangun dengan **Java Spring Boot** (backend) dan **jQuery + Bootstrap 5** (frontend).
 
@@ -75,7 +75,7 @@ Pastikan sudah terinstall:
 
 ```bash
 git clone [github.com](https://github.com/mhmmdrivaldhi/aplikasi-data-karyawan-java.git)
-cd aplikasi-data-karyawan
+cd aplikasi-data-karyawan-java
 ```
 
 ### 2. Buat Database MySQL
